@@ -1,0 +1,82 @@
+{
+  "name": "Niveau 2 - Virage",
+  "start": {
+    "x": 360,
+    "y": 1100
+  },
+  "parking": {
+    "x": 560,
+    "y": 300,
+    "width": 120,
+    "height": 160
+  },
+  "walls": [
+    {
+      "x": 180,
+      "y": 900,
+      "width": 40,
+      "height": 680
+    },
+    {
+      "x": 540,
+      "y": 900,
+      "width": 40,
+      "height": 680
+    },
+    {
+      "x": 360,
+      "y": 1240,
+      "width": 360,
+      "height": 40
+    },
+    {
+      "x": 180,
+      "y": 500,
+      "width": 40,
+      "height": 320
+    },
+    {
+      "x": 260,
+      "y": 340,
+      "width": 200,
+      "height": 40
+    },
+    {
+      "x": 400,
+      "y": 380,
+      "width": 40,
+      "height": 440
+    },
+    {
+      "x": 680,
+      "y": 380,
+      "width": 40,
+      "height": 440
+    },
+    {
+      "x": 540,
+      "y": 160,
+      "width": 280,
+      "height": 40
+    },
+    {
+      "x": 540,
+      "y": 600,
+      "width": 280,
+      "height": 40
+    }
+  ],
+  "obstacles": [],
+  "roadTiles": [
+    {
+      "x": 320,
+      "y": 840,
+      "tileKey": "road-asphalt-01"
+    },
+    {
+      "x": 240,
+      "y": 660,
+      "tileKey": "road-asphalt-03"
+    }
+  ]
+}

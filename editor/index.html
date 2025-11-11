@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Éditeur de niveaux - ParkRush</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="editor-container">
+        <!-- Header -->
+        <header class="editor-header">
+            <h1>🏎️ Éditeur de niveaux ParkRush</h1>
+            <div class="header-controls">
+                <div class="level-selector">
+                    <label>Niveau:</label>
+                    <select id="level-selector">
+                        <option value="">Choisir un niveau...</option>
+                    </select>
+                    <button id="btn-new-level" class="btn btn-secondary">🆕 Nouveau</button>
+                </div>
+                <input type="text" id="level-name" placeholder="Nom du niveau" value="Nouveau niveau">
+                <button id="btn-save" class="btn btn-primary">💾 Sauvegarder</button>
+                <button id="btn-save-as" class="btn btn-secondary">💾 Enregistrer sous</button>
+                <button id="btn-import" class="btn btn-secondary">📁 Importer</button>
+                <button id="btn-export" class="btn btn-secondary">💾 Exporter JSON</button>
+            </div>
+        </header>
+
+        <div class="editor-main">
+            <!-- Sidebar gauche - Outils -->
+            <aside class="sidebar sidebar-left">
+                <h2>🛠️ Outils</h2>
+                
+                <div class="tool-section">
+                    <button class="tool-btn active" data-tool="select" title="Sélectionner">
+                        🖱️ Sélection
+                    </button>
+                </div>
+
+                <div class="tool-section">
+                    <h3>Éléments de base</h3>
+                    <button class="tool-btn" data-tool="start" title="Point de départ">
+                        🏁 Départ
+                    </button>
+                    <button class="tool-btn" data-tool="parking" title="Zone de parking">
+                        🅿️ Parking
+                    </button>
+                    <button class="tool-btn" data-tool="wall" title="Mur">
+                        🧱 Mur
+                    </button>
+                    <button class="tool-btn" data-tool="obstacle" title="Obstacle (cône)">
+                        🚧 Obstacle
+                    </button>
+                </div>
+
+                <div class="tool-section">
+                    <h3>Éléments avancés</h3>
+                    <button class="tool-btn" data-tool="ramp" title="Rampe">
+                        📐 Rampe
+                    </button>
+                    <button class="tool-btn" data-tool="bridge" title="Pont">
+                        🌉 Pont
+                    </button>
+                    <button class="tool-btn" data-tool="platform" title="Plateforme">
+                        🏗️ Plateforme
+                    </button>
+                </div>
+
+                <div class="tool-section">
+                    <h3>Sprites & Tuiles</h3>
+                    <button class="tool-btn" data-tool="roadTile" title="Tuile de route">
+                        🛣️ Route
+                    </button>
+                    <button class="tool-btn" data-tool="grassTile" title="Tuile d'herbe">
+                        🌱 Herbe
+                    </button>
+                    <button class="tool-btn" data-tool="decoration" title="Décoration">
+                        🌳 Décoration
+                    </button>
+                </div>
+
+                <div class="tool-section">
+                    <h3>Options</h3>
+                    <label class="checkbox-label">
+                        <input type="checkbox" id="snap-to-grid" checked>
+                        Grille magnétique
+                    </label>
+                    <label class="slider-label">
+                        Taille grille:
+                        <input type="range" id="grid-size" min="10" max="100" value="20" step="10">
+                        <span id="grid-size-value">20</span>px
+                    </label>
+                    <label class="slider-label">
+                        Zoom:
+                        <input type="range" id="zoom" min="0.5" max="2" value="1" step="0.1">
+                        <span id="zoom-value">100</span>%
+                    </label>
+                </div>
+
+                <div class="tool-section">
+                    <h3>Navigation</h3>
+                    <div id="viewport-info" style="font-size: 0.85rem; color: #aaa; margin-bottom: 0.5rem;">
+                        Viewport: (0, 0)
+                    </div>
+                    <button id="btn-reset-view" class="btn btn-secondary" style="width: 100%; margin-bottom: 0.5rem;">
+                        🎯 Recentrer sur (0,0)
+                    </button>
+                    <div style="font-size: 0.75rem; color: #888; line-height: 1.5;">
+                        • Clic-droit + glisser : Pan<br>
+                        • Molette : Défiler verticalement<br>
+                        • Shift+Molette : Défiler horizontalement
+                    </div>
+                </div>
+
+                <div class="tool-section">
+                    <button id="btn-clear" class="btn btn-danger">🗑️ Tout effacer</button>
+                </div>
+            </aside>
+
+            <!-- Canvas principal -->
+            <div class="canvas-container">
+                <canvas id="editor-canvas"></canvas>
+                <div id="canvas-info" class="canvas-info">
+                    Position: <span id="mouse-pos">-</span> | 
+                    Éléments: <span id="element-count">0</span>
+                </div>
+            </div>
+
+            <!-- Sidebar droite - Propriétés -->
+            <aside class="sidebar sidebar-right">
+                <h2>⚙️ Propriétés</h2>
+                
+                <div id="properties-panel" class="properties-panel">
+                    <p class="no-selection">Sélectionnez un élément pour voir ses propriétés</p>
+                </div>
+
+                <div class="tool-section">
+                    <h3>🎨 Sprites disponibles</h3>
+                    <div id="sprite-catalog" class="sprite-catalog">
+                        <!-- Rempli dynamiquement -->
+                    </div>
+                </div>
+
+                <div class="tool-section">
+                    <h3>⌨️ Raccourcis</h3>
+                    <ul class="shortcuts-list">
+                        <li><kbd>Suppr</kbd> - Supprimer sélection</li>
+                        <li><kbd>Ctrl+C</kbd> - Copier</li>
+                        <li><kbd>Ctrl+V</kbd> - Coller</li>
+                        <li><kbd>Ctrl+Z</kbd> - Annuler</li>
+                        <li><kbd>Ctrl+Y</kbd> - Refaire</li>
+                        <li><kbd>Échap</kbd> - Désélectionner</li>
+                    </ul>
+                </div>
+            </aside>
+        </div>
+    </div>
+
+    <!-- Input file caché pour import -->
+    <input type="file" id="file-input" accept=".json" style="display: none;">
+
+    <script type="module" src="./editor.ts"></script>
+</body>
+</html>
+

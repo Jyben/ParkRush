@@ -1,0 +1,447 @@
+{
+  "name": "Level1",
+  "start": {
+    "x": 466,
+    "y": 1150
+  },
+  "parking": {
+    "x": 580,
+    "y": 60,
+    "width": 100,
+    "height": 106,
+    "zIndex": 0
+  },
+  "walls": [
+    {
+      "x": 291,
+      "y": 755,
+      "width": 870,
+      "height": 20,
+      "rotation": 89.93412861476519,
+      "zIndex": 0
+    },
+    {
+      "x": 639,
+      "y": 773,
+      "width": 827,
+      "height": 20,
+      "rotation": -89.89608531026754,
+      "zIndex": 1
+    },
+    {
+      "x": 465,
+      "y": 1197,
+      "width": 365,
+      "height": 20,
+      "rotation": 0.15697434563781498,
+      "zIndex": 2
+    },
+    {
+      "x": 303,
+      "y": 293,
+      "width": 62,
+      "height": 20,
+      "rotation": -68.36911316348208,
+      "zIndex": 3
+    },
+    {
+      "x": 333,
+      "y": 255,
+      "width": 44,
+      "height": 20,
+      "rotation": -39.472459848343824,
+      "zIndex": 4
+    },
+    {
+      "x": 367,
+      "y": 236,
+      "width": 34,
+      "height": 20,
+      "rotation": -25.820991974189283,
+      "zIndex": 5
+    },
+    {
+      "x": 514,
+      "y": 231,
+      "width": 269,
+      "height": 20,
+      "rotation": -0.6389598989916327,
+      "zIndex": 6
+    },
+    {
+      "x": 706,
+      "y": 366,
+      "width": 109,
+      "height": 20,
+      "rotation": -6.137873581922237,
+      "zIndex": 7
+    },
+    {
+      "x": 900,
+      "y": 360,
+      "width": 301,
+      "height": 20,
+      "rotation": -0.03569088793740725,
+      "zIndex": 8
+    },
+    {
+      "x": 693,
+      "y": 219,
+      "width": 101,
+      "height": 20,
+      "rotation": -21.54230477793328,
+      "zIndex": 9
+    },
+    {
+      "x": 895,
+      "y": 200,
+      "width": 310,
+      "height": 20,
+      "rotation": 179.98270055191918,
+      "zIndex": 10
+    }
+  ],
+  "obstacles": [
+    {
+      "x": 900,
+      "y": 600,
+      "radius": 31,
+      "hitbox": {
+        "shape": "circle",
+        "radius": 31
+      },
+      "sprite": "tree-small",
+      "zIndex": 0
+    }
+  ],
+  "ramps": [
+    {
+      "x": 698,
+      "y": 318,
+      "width": 100,
+      "height": 100,
+      "elevationStart": 0,
+      "elevationEnd": 60,
+      "direction": "east",
+      "rotation": 0,
+      "sprite": "road-asphalt-51",
+      "zIndex": 1
+    },
+    {
+      "x": 698,
+      "y": 220,
+      "width": 100,
+      "height": 100,
+      "elevationStart": 0,
+      "elevationEnd": 60,
+      "direction": "east",
+      "rotation": 0,
+      "sprite": "road-asphalt-16",
+      "zIndex": 2
+    }
+  ],
+  "bridges": [
+    {
+      "x": 797,
+      "y": 271,
+      "width": 100,
+      "height": 100,
+      "elevation": 59,
+      "rotation": 0,
+      "sprite": "road-asphalt-40",
+      "zIndex": 3
+    },
+    {
+      "x": 797,
+      "y": 220,
+      "width": 100,
+      "height": 100,
+      "elevation": 59,
+      "rotation": 0,
+      "sprite": "road-asphalt-04",
+      "zIndex": 4
+    },
+    {
+      "x": 896,
+      "y": 221,
+      "width": 100,
+      "height": 100,
+      "elevation": 60,
+      "rotation": 0,
+      "sprite": "road-asphalt-04",
+      "zIndex": 6
+    },
+    {
+      "x": 894,
+      "y": 271,
+      "width": 100,
+      "height": 100,
+      "elevation": 60,
+      "rotation": 0,
+      "sprite": "road-asphalt-40",
+      "zIndex": 7
+    }
+  ],
+  "decorations": [
+    {
+      "type": "tree-small",
+      "x": 240,
+      "y": 800,
+      "scale": 1,
+      "rotation": 0,
+      "sprite": "tree-small",
+      "zIndex": 33
+    },
+    {
+      "type": "tree-small",
+      "x": 240,
+      "y": 640,
+      "scale": 1,
+      "rotation": 0,
+      "sprite": "tree-small",
+      "zIndex": 34
+    },
+    {
+      "type": "tree-small",
+      "x": 240,
+      "y": 960,
+      "scale": 1,
+      "rotation": 0,
+      "sprite": "tree-small",
+      "zIndex": 35
+    },
+    {
+      "type": "tree-small",
+      "x": 240,
+      "y": 1120,
+      "scale": 1,
+      "rotation": 0,
+      "sprite": "tree-small",
+      "zIndex": 36
+    },
+    {
+      "type": "tree-small",
+      "x": 240,
+      "y": 480,
+      "scale": 1,
+      "rotation": 0,
+      "sprite": "tree-small",
+      "zIndex": 33
+    },
+    {
+      "type": "tree-small",
+      "x": 680,
+      "y": 480,
+      "scale": 1,
+      "rotation": 0,
+      "sprite": "tree-small",
+      "zIndex": 38
+    },
+    {
+      "type": "tree-small",
+      "x": 1080,
+      "y": 560,
+      "scale": 1,
+      "rotation": 0,
+      "sprite": "tree-small",
+      "zIndex": 39
+    },
+    {
+      "type": "tree-small",
+      "x": 680,
+      "y": 800,
+      "scale": 1,
+      "rotation": 0,
+      "sprite": "tree-small",
+      "zIndex": 40
+    },
+    {
+      "type": "tree-small",
+      "x": 680,
+      "y": 640,
+      "scale": 1,
+      "rotation": 0,
+      "sprite": "tree-small",
+      "zIndex": 41
+    },
+    {
+      "type": "tree-small",
+      "x": 1020,
+      "y": 860,
+      "scale": 1,
+      "rotation": 0,
+      "sprite": "tree-small",
+      "zIndex": 42
+    },
+    {
+      "type": "tree-small",
+      "x": 680,
+      "y": 1120,
+      "scale": 1,
+      "rotation": 0,
+      "sprite": "tree-small",
+      "zIndex": 43
+    },
+    {
+      "type": "tree-small",
+      "x": 680,
+      "y": 960,
+      "scale": 1,
+      "rotation": 0,
+      "sprite": "tree-small",
+      "zIndex": 44
+    }
+  ],
+  "roadTiles": [
+    {
+      "x": 400,
+      "y": 340,
+      "tileKey": "road-asphalt-22",
+      "zIndex": 37
+    },
+    {
+      "x": 520,
+      "y": 340,
+      "tileKey": "road-asphalt-23",
+      "zIndex": 9
+    },
+    {
+      "x": 520,
+      "y": 460,
+      "tileKey": "road-asphalt-23",
+      "zIndex": 10
+    },
+    {
+      "x": 403,
+      "y": 458,
+      "tileKey": "road-asphalt-22",
+      "zIndex": 38
+    },
+    {
+      "x": 400,
+      "y": 580,
+      "tileKey": "road-asphalt-22",
+      "zIndex": 12
+    },
+    {
+      "x": 400,
+      "y": 700,
+      "tileKey": "road-asphalt-22",
+      "zIndex": 13
+    },
+    {
+      "x": 400,
+      "y": 820,
+      "tileKey": "road-asphalt-22",
+      "zIndex": 14
+    },
+    {
+      "x": 400,
+      "y": 940,
+      "tileKey": "road-asphalt-22",
+      "zIndex": 15
+    },
+    {
+      "x": 520,
+      "y": 580,
+      "tileKey": "road-asphalt-23",
+      "zIndex": 16
+    },
+    {
+      "x": 520,
+      "y": 700,
+      "tileKey": "road-asphalt-23",
+      "zIndex": 17
+    },
+    {
+      "x": 520,
+      "y": 820,
+      "tileKey": "road-asphalt-23",
+      "zIndex": 18
+    },
+    {
+      "x": 520,
+      "y": 940,
+      "tileKey": "road-asphalt-23",
+      "zIndex": 19
+    },
+    {
+      "x": 520,
+      "y": 1060,
+      "tileKey": "road-asphalt-23",
+      "zIndex": 20
+    },
+    {
+      "x": 400,
+      "y": 1060,
+      "tileKey": "road-asphalt-85",
+      "zIndex": 21
+    },
+    {
+      "x": 280,
+      "y": 1060,
+      "tileKey": "road-asphalt-21",
+      "zIndex": 23
+    },
+    {
+      "x": 280,
+      "y": 940,
+      "tileKey": "road-asphalt-21",
+      "zIndex": 24
+    },
+    {
+      "x": 280,
+      "y": 820,
+      "tileKey": "road-asphalt-21",
+      "zIndex": 25
+    },
+    {
+      "x": 280,
+      "y": 700,
+      "tileKey": "road-asphalt-21",
+      "zIndex": 26
+    },
+    {
+      "x": 280,
+      "y": 580,
+      "tileKey": "road-asphalt-21",
+      "zIndex": 27
+    },
+    {
+      "x": 280,
+      "y": 460,
+      "tileKey": "road-asphalt-21",
+      "zIndex": 28
+    },
+    {
+      "x": 280,
+      "y": 340,
+      "tileKey": "road-asphalt-21",
+      "zIndex": 29
+    },
+    {
+      "x": 280,
+      "y": 220,
+      "tileKey": "road-asphalt-06",
+      "zIndex": 30
+    },
+    {
+      "x": 399,
+      "y": 220,
+      "tileKey": "road-asphalt-04",
+      "zIndex": 31
+    },
+    {
+      "x": 520,
+      "y": 220,
+      "tileKey": "road-asphalt-04",
+      "zIndex": 32
+    },
+    {
+      "x": 420,
+      "y": 360,
+      "tileKey": "road-asphalt-22",
+      "zIndex": 39
+    }
+  ]
+}

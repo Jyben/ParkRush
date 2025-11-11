@@ -1,0 +1,102 @@
+{
+  "name": "Level4",
+  "start": {
+    "x": 640,
+    "y": 1080
+  },
+  "parking": {
+    "x": 640,
+    "y": 720,
+    "width": 140,
+    "height": 180
+  },
+  "walls": [
+    {
+      "x": 640,
+      "y": 60,
+      "width": 1280,
+      "height": 20,
+      "rotation": 0
+    },
+    {
+      "x": 640,
+      "y": 1180,
+      "width": 1280,
+      "height": 20,
+      "rotation": 0
+    },
+    {
+      "x": 40,
+      "y": 720,
+      "width": 20,
+      "height": 1200,
+      "rotation": 0
+    },
+    {
+      "x": 1240,
+      "y": 720,
+      "width": 20,
+      "height": 1200,
+      "rotation": 0
+    }
+  ],
+  "obstacles": [
+    {
+      "x": 860,
+      "y": 420,
+      "radius": 20
+    }
+  ],
+  "ramps": [
+    {
+      "x": 640,
+      "y": 920,
+      "width": 180,
+      "height": 180,
+      "rotation": 0,
+      "elevationStart": 0,
+      "elevationEnd": 60,
+      "direction": "north"
+    },
+    {
+      "x": 640,
+      "y": 520,
+      "width": 180,
+      "height": 180,
+      "rotation": 0,
+      "elevationStart": 60,
+      "elevationEnd": 0,
+      "direction": "south"
+    },
+    {
+      "x": 440,
+      "y": 720,
+      "width": 180,
+      "height": 180,
+      "rotation": 0,
+      "elevationStart": 0,
+      "elevationEnd": 60,
+      "direction": "east"
+    },
+    {
+      "x": 840,
+      "y": 720,
+      "width": 180,
+      "height": 180,
+      "rotation": 0,
+      "elevationStart": 60,
+      "elevationEnd": 0,
+      "direction": "west"
+    }
+  ],
+  "bridges": [
+    {
+      "x": 640,
+      "y": 720,
+      "width": 220,
+      "height": 220,
+      "elevation": 60,
+      "rotation": 0
+    }
+  ]
+}
